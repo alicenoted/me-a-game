@@ -8,7 +8,9 @@
 
 ## 怎麼玩
 
-直接用瀏覽器打開 `index.html` 就能玩（不用安裝任何東西），或部署到 GitHub Pages。
+線上版：**https://alicenoted-coder.github.io/me-a-game/**（merge 到 `main` 後由 GitHub Actions 自動部署）
+
+也可以直接用瀏覽器打開 `index.html` 離線玩，不用安裝任何東西。
 
 第一次進入會走「角色建立」流程：取名字 → 捏像素頭像 → 分配屬性 → 記錄人生章節。
 存檔保存在瀏覽器 `localStorage`，可以在「設定」匯出／匯入 JSON 備份。
