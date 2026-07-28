@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ME: A GAME — 人生冒險 RPG</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%231a1c2c'/><rect x='4' y='3' width='8' height='6' fill='%23ffcd75'/><rect x='5' y='10' width='6' height='4' fill='%2341a6f6'/></svg>">
+</head>
+<body>
+  <div id="app">
+
+    <!-- 標題畫面 -->
+    <section id="screen-title">
+      <div>
+        <div class="game-logo">ME: A GAME</div>
+        <div class="game-logo-sub">人生冒險 RPG</div>
+      </div>
+      <div class="title-avatar-frame">
+        <canvas id="title-avatar" width="128" height="128" aria-label="角色預覽"></canvas>
+      </div>
+      <div id="title-buttons"></div>
+      <div class="text-muted">存檔保存在這台裝置的瀏覽器裡</div>
+    </section>
+
+    <!-- 角色建立精靈 -->
+    <section id="screen-wizard" class="hidden">
+      <div class="panel">
+        <div class="wizard-steps" id="wizard-steps"></div>
+        <div id="wizard-body"></div>
+        <div class="wizard-nav">
+          <button class="btn" id="wizard-back">◀ 上一步</button>
+          <button class="btn btn-gold" id="wizard-next">下一步 ▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 主畫面 -->
+    <section id="screen-main" class="hidden">
+      <div class="panel" id="hud">
+        <div id="hud-avatar-box" title="到「設定」可以重新編輯外觀">
+          <canvas id="hud-avatar" width="96" height="96"></canvas>
+        </div>
+        <div id="hud-info">
+          <div>
+            <span id="hud-name"></span>
+            <span id="hud-title-badge"></span>
+          </div>
+          <div id="hud-meta">
+            <span id="hud-level"></span>
+            <span id="hud-ap"></span>
+            <span id="hud-streak"></span>
+          </div>
+          <div class="xp-bar-wrap">
+            <div class="bar">
+              <div class="bar-fill" id="hud-xp-fill" style="background: var(--gold);"></div>
+              <div class="bar-label" id="hud-xp-label"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav id="tabs"></nav>
+
+      <div class="panel" id="tab-panel"></div>
+    </section>
+
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toasts"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/avatar.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
