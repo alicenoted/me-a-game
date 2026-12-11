@@ -37,6 +37,11 @@ docs/superpowers/specs/  設計文件
 node --test tests/logic.test.js tests/avatar.test.js
 ```
 
+## 生活習慣紀錄（LINE Bot）
+
+`habit-tracker/` 是另一個獨立的小工具：做完事傳給 LINE Bot，自動分類存檔，網頁看頻率、修正錯誤。
+詳見 [habit-tracker/README.md](habit-tracker/README.md)。
+
 ## 授權說明
 
 像素中文字型使用 [Cubic 11 俐方體11號](https://github.com/ACh-K/Cubic-11)（SIL Open Font License），字型檔已內建於 `assets/fonts/`。
