@@ -1,7 +1,0 @@
-.env
-data
-test
-demo.js
-Dockerfile
-.dockerignore
-supabase
